@@ -178,7 +178,6 @@ ext_module = Extension(
     libraries=libraries,
     library_dirs=["/usr/lib", "/usr/lib64", "/lib", "/lib64"],
     extra_compile_args=["-fPIC"],
-    extra_link_args=["-shared"],
 )
 
 setup(
